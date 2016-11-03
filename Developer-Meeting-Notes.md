@@ -1,3 +1,24 @@
+### Sep 22
+
+* Auditors: language, library
+    * Synchronize between auditors and the key server? Raft algorithm? How is CoSi doing?
+
+* Collectively work on [#82](../issues/82) / [#86](../issues/86)
+
+* APB: document hacking on TM with github OTR
+
+* golang client
+    * client library
+    * coniksclient command line interface
+    * this informs the api to expose to cgo
+
+* Does the client need an initial STR "baked in"? (prevent re-use of an "old" registration)
+
+* Possible attacks:
+    * username is registered at an earlier epoch, then removed, can the server equivocate? Can this be detected via auditors? The only way that clients can know about the equivocation is to verify the proof itself. What exactly is "the proof"? Still not sure this can't be detected by querying auditors.
+
+* Auditor distribution: consensus based? partitioning attacks? We should open an issue for this.
+
 ### Sep 1
 * Pulls
     * [#74](../issues/74) is the only blocker to release
