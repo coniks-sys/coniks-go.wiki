@@ -53,3 +53,5 @@
     * document client operations before trying to design the api to expose from the server (arlo's wish) -> Readme.md in client package
 
 * Move meeting time to 30 min later
+
+<iframe src="https://etherpad.wikimedia.org/p/coniks-go-meetings"></iframe>
