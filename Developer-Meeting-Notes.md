@@ -1,16 +1,3 @@
-**Dec 5**
-
-Agenda:
-
-*   how to report these different errors to the user
-*   how to keep the client in sync w/ the epoch
-*   Arlo's idea on key versioning #149
-  *   This is Joe's idea or maybe Google's
-
-*   Huy's practice presentation
-*   rust merkletree implementation 
-  *   [https://github.com/SpinResearch/merkle.rs](https://github.com/SpinResearch/merkle.rs)
-  *   (this looks pretty neat; but Rust is quite different from Golang though)
 
 **Nov 17**
 
