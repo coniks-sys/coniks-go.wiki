@@ -9,6 +9,8 @@ This page maintains an overview of some major *open problems* we encountered as 
 
 * how to deal with different error-messages (server- and client-side): [issue](https://github.com/coniks-sys/coniks-go/issues/150)
 
+* explore alternatives to temporary-bindings: [issue](https://github.com/coniks-sys/coniks-go/issues/149)
+
 
 **TODO: (IK)** complete above list and structure it when it becomes longer
 
