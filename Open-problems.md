@@ -1,4 +1,4 @@
-This page maintains an overview of some major open problems we encountered as well as important features which aren't implemented yet (together with links to related open issues where feasible):
+This page maintains an overview of some major *open problems* we encountered as well as *important features* which aren't implemented yet (together with links to related open issues where feasible):
 
 * How to rotate the VRF-key for re-randomizing the tree: [rel. issue](https://github.com/coniks-sys/coniks-go/issues/120)
 
