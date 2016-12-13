@@ -11,6 +11,12 @@ This page maintains an overview of some major *open problems* we encountered as 
 
 * explore alternatives to temporary-bindings: [issue](https://github.com/coniks-sys/coniks-go/issues/149)
 
+* key-change operation: [issue](https://github.com/coniks-sys/coniks-go/issues/92)
+
+* PKI for server-keys: [issue](https://github.com/coniks-sys/coniks-go/issues/52)
+
+* "whistle-blowing": [issue](https://github.com/coniks-sys/coniks-go/issues/87)
+
 
 
 **TODO: (IK)** complete above list and structure it when it becomes longer
