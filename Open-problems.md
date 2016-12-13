@@ -3,7 +3,7 @@ This page maintains an overview of some major *open problems* we encountered as 
 * How to rotate the VRF-key for re-randomizing the tree: [rel. issue](https://github.com/coniks-sys/coniks-go/issues/120)
 
 * Auditing mechanism: [details](https://github.com/coniks-sys/coniks-go/issues/151)
-  * explore alternatives/additions to auditing: pro-active security through [CoSi](https://github.com/coniks-sys/coniks-go/issues/76) or "the" blockchain [see discussion](https://github.com/coniks-sys/coniks-go/issues/151#issuecomment-265107850) for further details pointers
+  * explore alternatives/additions to auditing: pro-active security through [CoSi](https://github.com/coniks-sys/coniks-go/issues/76) or "the" blockchain [see discussion](https://github.com/coniks-sys/coniks-go/issues/151#issuecomment-265107850) for further details/pointers
 
 * first-party account verification
 
